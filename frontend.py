@@ -2,7 +2,7 @@ import streamlit as st
 import requests
 
 # Backend API URL
-API_URL = "https://truthlens-api.onrender.com/verify_claim"
+API_URL = "https://truthlens-api-owob.onrender.com/verify_claim"
 
 st.set_page_config(page_title="TruthLens", layout="centered")
 
